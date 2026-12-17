@@ -37,7 +37,7 @@ jobs:
     steps:
       - run: echo "All checks passed"
 
-    parallel-demo:
+  parallel-demo:
     runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7.0.1
